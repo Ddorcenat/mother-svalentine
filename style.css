@@ -1,0 +1,201 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden; 
+}
+
+.hero-header {
+    background-image: url('header.jpg'); 
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    width: 100%;
+    position: relative;
+    border-bottom: 5px solid #9b59b6; 
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.6); 
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    color: #dcd0ff;
+    margin: 0;
+    text-shadow: 0 0 20px #9b59b6; 
+}
+
+h2 {
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    margin-top: 10px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+main {
+    max-width: 900px;
+    margin: -50px auto 0; 
+    padding: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.content {
+    background-color: #111;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(138, 43, 226, 0.4); 
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #333;
+}
+
+.message-box {
+    flex: 1;
+    padding-right: 20px;
+    min-width: 300px;
+}
+
+.message-box h3 {
+    color: #9b59b6;
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+.message-box p {
+    line-height: 1.6;
+    font-size: 1.1rem;
+    color: #ddd;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: #9b59b6;
+    margin-top: 20px;
+}
+
+.photo-frame {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+}
+
+.photo-frame img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+    border: 3px solid #fff;
+    box-shadow: 10px 10px 0px #9b59b6;
+    transition: transform 0.3s ease;
+}
+
+.photo-frame img:hover {
+    transform: scale(1.05) rotate(2deg); 
+}
+
+/* 5. ANIMATIONS */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in-down {
+    animation: fadeInDown 1.5s ease-out;
+}
+
+.fade-in-up {
+    animation: fadeInUp 1.5s ease-out 0.5s forwards; 
+    opacity: 0; 
+}
+
+.fade-in-delay {
+    animation: fadeInUp 1.5s ease-out 1s forwards; 
+    opacity: 0; 
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.mom-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem; 
+    margin-top: 5px;
+    text-shadow: 0 0 10px #9b59b6;
+}
+
+.son-name {
+    font-size: 1.5rem;
+    color: #fff; 
+    display: block; 
+    margin-top: 5px;
+}
+
+.message-box {
+    transition: all 0.3s ease; 
+    border: 2px solid transparent; 
+}
+
+.message-box:hover {
+    background-color: #1a1a1a; 
+    border-color: #dcd0ff; 
+    box-shadow: 0 0 25px #bf55ec, 0 0 50px #9b59b6; 
+    transform: scale(1.02); 
+    cursor: default;
+}
+
+.sparkle-text {
+    transition: all 0.3s ease;
+}
+
+.sparkle-text:hover {
+    color: #fff;
+    text-shadow: 
+        0 0 10px #fff, 
+        0 0 20px #fff, 
+        0 0 40px #e056fd, 
+        0 0 80px #e056fd;
+    animation: sparks 1.5s infinite alternate; 
+    cursor: pointer;
+}
+
+
+@keyframes sparks {
+    0% {
+        text-shadow: 
+            0 0 5px #fff, 
+            0 0 10px #fff, 
+            0 0 20px #e056fd, 
+            0 0 40px #e056fd;
+    }
+    100% {
+        text-shadow: 
+            0 0 20px #fff, 
+            0 0 30px #ff4da6, 
+            0 0 60px #ff4da6, 
+            0 0 80px #ff4da6;
+    }
+}
